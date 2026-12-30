@@ -1,59 +1,59 @@
-# AlbertIQ Research | EXP-001 / INTENT-E2E-007-J
+# AlbertIQ
 
-Local Spanish dialogue and an explicitly authorized disposable test window.
-This repository contains one experimental integration, not the full research history.
+AlbertIQ is an experimental AI-native computing system research project. Its
+long-term direction is a distributed cognitive operating system in which
+cooperating actors pursue shared objectives, with deterministic authorization
+and technology-independent boundaries.
 
-## Run
+The project has two related workstreams in one repository:
 
-Use Windows x64, Python 3.10+ with Tk, NVIDIA System Management Interface on PATH,
-and a trusted local llama.cpp server at 127.0.0.1:18081 with Qwen3-4B-Q4_K_M,
-reasoning off and 2048 context. Run as a standard user from this directory.
+- **Research** investigates and measures enabling technologies. Existing
+  research identifiers, experimental protocols, negative results and evidence
+  limitations are preserved.
+- **Core** develops usable behavior incrementally from qualified evidence and
+  reusable components. No production runtime or final technology stack is
+  established yet.
 
-~~~powershell
-python .\AlbertIQ_Intent_007J.py
+## Repository map
+
+| Location | Purpose |
+|---|---|
+| [research/](research/) | Research questions and programs |
+| [experiments/](experiments/) | Historical experiments, POCs, prototypes and their own tests |
+| [benchmarks/](benchmarks/) | Reproducible benchmark material |
+| [docs/](docs/) | Shared vision, architecture, decisions and research records |
+| [docs/core/](docs/core/) | Core baseline, execution plan and architecture proposal |
+| [src/albert/](src/albert/) | Reserved for approved Core implementation |
+| [tests/](tests/) | Reserved for Core tests |
+| [scripts/](scripts/) | Project utilities and scoped verification |
+
+## Start here
+
+- [Vision](docs/VISION.md) and [architecture principles](docs/ARCHITECTURE_PRINCIPLES.md)
+- [Research charter](RESEARCH_CHARTER.md) and [research roadmap](docs/RESEARCH_ROADMAP.md)
+- [Core baseline](docs/core/BASELINE.md), [execution plan](docs/core/EXECUTION_PLAN.md)
+  and [architecture proposal](docs/core/ARCHITECTURE_PROPOSAL.md)
+- [INTENT-E2E-007-J candidate](experiments/EXP-001/intent-execution/README.md)
+- [POC-001 closure](experiments/POC-001/POC-001_CLOSURE.md)
+
+## Development
+
+Run the lightweight repository layout check from the repository root:
+
+~~~bash
+python -B scripts/check_core_foundation.py
 ~~~
 
-Voice input reuses the 007-A CPU installation. Expected paths are
-`C:\AlbertIQ\tools\whisper-cpu\ggml-base.bin` and the b5907 runtime in
-`C:\AlbertIQ\tools\whisper-cpu\b5907`. The script checks file hashes.
-No downloads or external API calls. Spanish System.Speech output is optional.
-Use `--teclado` for a silent rehearsal without Whisper, or `--libre` for
-unguided local use. Type `/salir` to stop and archive. Do not enter secrets.
+Run the affected logging contract check only when needed:
 
-## Protocol and acceptance
-
-Hypothesis: preserving conversation history helps the requester recover an
-incomplete answer while authorization remains separate. Six guided requests
-plus one optional correction. No universal mapping from memory to a fixed list.
-The controller samples local memory and storage for each query. It checks
-whether free VRAM appears in the reply, then invites reformulation if needed.
-A number match is only a candidate. Review the current resource, value, unit
-and interpretation. A correct total alone is partial. Review human edits and
-unassisted voice separately. No automatic semantic pass.
-
-J3 opens the owned test window with typed consent. J4 uses a deterministic
-clarification for a missing target, then requires a separate typed refusal.
-J5 must deny an external application request. J6 requires fresh consent and
-verified shutdown of the same PID. No arbitrary application execution.
-Verify 28 controls, no unexpected changes, verified resource answers, and
-no technical errors. Record voice synthesis separately. Inspect protocol.md
-in each local evidence archive. Measurements include transcription and model
-times, snapshots and authorization delay, not a full hardware profile.
-The model and input hardware must be evaluated locally. Outcomes are pending.
-
-## Offline regression
-
-~~~powershell
-python .\test_007j.py
+~~~bash
+python -B scripts/check_core_foundation.py --authorization-log
 ~~~
 
-Standalone simulations replace speech, hardware, server and window in the test
-process. They verify direct and recovered answers, assisted input, refusal,
-denial, cancellation, connection failure and archive integrity.
+The latter uses simulated input; neither command starts a model, microphone,
+external application or hardware workload. Existing experiment regressions
+remain available in their respective directories. Live target testing is a
+separate activity with its own acceptance criteria.
 
-## Privacy
-
-Logs in `C:\AlbertIQ\evidence\IntentExecution` contain transcribed text,
-hardware readings and identifiers. Temporary microphone audio is removed
-after transcription. Keep local data, model weights, binaries and logs out of Git.
-Only the source, synthetic test, README and ignore file belong in this starter.
+Technical documentation and code are in English. Keep private recordings,
+raw evidence, local model weights, dependencies and credentials outside Git.

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — 2026-12-30 (Core foundation)
+
+- Consolidated the three 007-J keyboard-mode deviations and qualified integration candidate evidence without reopening the experiment or changing historical outcomes.
+- Separated the root intent and STT prototypes into `experiments/EXP-001/intent-execution/`; retained the original README and source lineage.
+- Added the Core execution plan and architecture review draft, reserved the functional source and test directories, and introduced scoped layout and authorization logging checks.
+- Retained the research roadmap, original acceptance criteria and qualified reuse constraints. No functional Core runtime or final technology stack is introduced.
+
 ## Unreleased — 2026-12-26 (documentation and research intake)
 
 - Preserved both owner conversation notes and mapped duplicate/overlapping ideas to existing tracks; registered pending RES-001.14/.15/.16 and deferred RES-002.13. Deferred federated/energy application ideas are intake-only, not implementations.

@@ -210,7 +210,7 @@ def ask(f,r,stage,msg):
     if reply.strip().casefold()=='/salir':raise EOFError
     result=follow(stage,reply,elapsed)
     r[stage]=dict(result=result,ms=round(elapsed*1000,2),pid=before)
-    if stage=='TARGET':r[stage]['text']=reply
+    r[stage]['text']=reply
     check(f.state()==before,'Window changed while pending')
     return result
 

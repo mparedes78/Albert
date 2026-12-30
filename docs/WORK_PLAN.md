@@ -92,3 +92,7 @@ Owner-approved EXP-001 **Accepted with Limitations**. See [qualified closure](..
 ## 2026-12-26 integration checkpoint
 
 EXP-001 F3 qualified closure, EXP-002 F4 formal INCONCLUSIVE with scoped exploratory reuse and POC-001 closed interaction evidence are recorded in the [current intake](BACKLOG_INTAKE_20261226.md) and [Computer handoff](ALBERT_COMPUTER_MODULE_RESEARCH_HANDOFF.md). Do not equate administrative closure with unqualified gate acceptance or consider F4/F5/F6 completed. Keep the human-directed intent-first objective and distributed foundations priority. [January proposal](JANUARY_2027_EXECUTION_PROPOSAL.md): owner review before narrowing EXP-003 design. New questions stay in pending research until selected; no change to stage gates.
+
+## 2026-12-30 — Core workstream
+
+The owner agreed to maintain Research and Albert Core as distinct workstreams in the same repository. See the [Core baseline](core/BASELINE.md) and [execution plan](core/EXECUTION_PLAN.md). The 007-J integration candidate and POC-001 components retain their experimental provenance and limitations. Existing research stages, priorities and gates are unchanged. Core architecture is [under review](core/ARCHITECTURE_PROPOSAL.md); runtime implementation requires the appropriate design approval.
