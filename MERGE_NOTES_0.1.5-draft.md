@@ -1,0 +1,3 @@
+# Merge notes — 0.1.5-draft
+
+Documentation checkpoint, not a replacement for the active repository. The package extends v0.1.4-draft and includes the historical community reproduction package plus its corrected v2 runner. Compare against both the Windows project and WSL working checkout before copying. Preserve newer local changes, active approved protocols, runtime artifacts, model files, original benchmark data and reprocessed evidence. Do not overwrite user-local files blindly. The archive contains only transcribed community results, not the operator's raw logs. The original runner remains unchanged; use the separate v2 runner in future diagnostics. No execution is required to read or review this release. Upstream publication remains subject to owner approval.

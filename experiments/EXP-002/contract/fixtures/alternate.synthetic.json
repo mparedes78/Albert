@@ -1,0 +1,154 @@
+{
+  "schema_version": "0.1.0-draft",
+  "snapshot_id": "fixture-002",
+  "node_id": "research-node-001",
+  "execution_context_id": "guest-001",
+  "collection_started_at": "2026-01-01T00:00:00Z",
+  "collection_finished_at": "2026-01-01T00:00:04Z",
+  "entities": [
+    {
+      "id": "host-001",
+      "kind": "physical_host"
+    },
+    {
+      "id": "guest-001",
+      "kind": "execution_context",
+      "backing_host_id": "host-001",
+      "backing_status": "resolved"
+    },
+    {
+      "id": "pool-001",
+      "kind": "resource_pool",
+      "parent_id": "guest-001",
+      "resource_kind": "storage"
+    }
+  ],
+  "providers": [
+    {
+      "id": "provider-001",
+      "version": "fixture-only",
+      "status": "known",
+      "scope": "guest-001",
+      "started_at": "2026-01-01T00:00:00Z",
+      "finished_at": "2026-01-01T00:00:04Z",
+      "evidence_ref": "synthetic-evidence"
+    }
+  ],
+  "observations": [
+    {
+      "subject_id": "host-001",
+      "metric": "cpu.physical_cores",
+      "category": "static",
+      "scope": "physical_host",
+      "status": "known",
+      "unit": "count",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 8,
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "guest-001",
+      "metric": "cpu.visible_processors",
+      "category": "static",
+      "scope": "execution_context",
+      "status": "known",
+      "unit": "count",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 4,
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "guest-001",
+      "metric": "cpu.architecture",
+      "category": "static",
+      "scope": "execution_context",
+      "status": "known",
+      "unit": "string",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": "aarch64",
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "guest-001",
+      "metric": "memory.visible_total_bytes",
+      "category": "static",
+      "scope": "execution_context",
+      "status": "known",
+      "unit": "bytes",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 8589934592,
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "guest-001",
+      "metric": "memory.available_bytes",
+      "category": "dynamic",
+      "scope": "execution_context",
+      "status": "known",
+      "unit": "bytes",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 4294967296,
+      "provenance": "reported",
+      "valid_until": "2026-01-01T00:00:32Z"
+    },
+    {
+      "subject_id": "guest-001",
+      "metric": "cpu.quota",
+      "category": "constraint",
+      "scope": "execution_context",
+      "status": "known",
+      "unit": "cores",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "pool-001",
+      "metric": "storage.visible_total_bytes",
+      "category": "static",
+      "scope": "resource_pool",
+      "status": "known",
+      "unit": "bytes",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 100000000000,
+      "provenance": "reported"
+    },
+    {
+      "subject_id": "pool-001",
+      "metric": "storage.available_bytes",
+      "category": "dynamic",
+      "scope": "resource_pool",
+      "status": "known",
+      "unit": "bytes",
+      "provider_id": "provider-001",
+      "observed_at": "2026-01-01T00:00:02Z",
+      "evidence_ref": "synthetic-evidence",
+      "value": 20000000000,
+      "provenance": "reported",
+      "valid_until": "2026-01-01T00:00:32Z"
+    }
+  ],
+  "extensions": {
+    "fixture.synthetic": true,
+    "example.platform": {
+      "family": "synthetic-alternative"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Contributor governance — proposal, not active terms
+
+Before accepting external code/assets, establish documented contribution licensing, provenance and authorization. Require contributor confirmation of rights to submitted work, no employer/client confidential material, third-party notice/license declarations and reproducible tests. Keep authorship and modification history. A Developer Certificate of Origin or contributor license agreement is a candidate, not selected; obtain legal review and owner approval before publishing binding terms. Upstream contributions follow the upstream project's own rules. Do not claim ownership of pre-existing third-party IP or require users to surrender unrelated rights. Verify privacy and security of externally shared logs.
