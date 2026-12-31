@@ -74,6 +74,19 @@ class Goal:
         text(self.desired_outcome, "desired outcome")
 
 
+def canonical_parameters(parameters: tuple[tuple[str, str], ...]) -> tuple[tuple[str, str], ...]:
+    if not isinstance(parameters, tuple):
+        raise ValueError("Parameters must be immutable")
+    for pair in parameters:
+        if not isinstance(pair, tuple) or len(pair) != 2:
+            raise ValueError("Invalid parameter pair")
+        text(pair[0], "parameter name")
+        text(pair[1], "parameter value")
+    if len({key for key, _ in parameters}) != len(parameters):
+        raise ValueError("Duplicate parameter key")
+    return tuple(sorted(parameters))
+
+
 @dataclass(frozen=True)
 class Task:
     id: str
@@ -91,16 +104,7 @@ class Task:
             raise ValueError("Invalid task revision")
         if not isinstance(self.capability, CapabilityRef):
             raise ValueError("Invalid capability reference")
-        if not isinstance(self.parameters, tuple):
-            raise ValueError("Parameters must be immutable")
-        for pair in self.parameters:
-            if not isinstance(pair, tuple) or len(pair) != 2:
-                raise ValueError("Invalid parameter pair")
-            text(pair[0], "parameter name")
-            text(pair[1], "parameter value")
-        if len({key for key, _ in self.parameters}) != len(self.parameters):
-            raise ValueError("Duplicate parameter key")
-        object.__setattr__(self, "parameters", tuple(sorted(self.parameters)))
+        object.__setattr__(self, "parameters", canonical_parameters(self.parameters))
 
     def arguments(self) -> dict[str, str]:
         return dict(self.parameters)

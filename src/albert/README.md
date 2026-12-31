@@ -7,3 +7,6 @@ an injected provider; it does not access hardware by itself.
 
 See [contract design and evidence](../../docs/core/CONTRACTS_DESIGN.md)
 and the [execution plan](../../docs/core/EXECUTION_PLAN.md).
+
+CORE-004 adds a local ActorRuntime for discovery, bounded cooperative
+dispatch and diagnostic journals. See [runtime design](../../docs/core/ACTOR_RUNTIME.md).
