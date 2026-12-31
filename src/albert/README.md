@@ -14,3 +14,6 @@ dispatch and diagnostic journals. See [runtime design](../../docs/core/ACTOR_RUN
 CORE-005 adds a bounded conversation bridge and a replaceable local
 intent interpreter. The model proposes slots; the runtime and policy
 execute only a configured read capability. See [conversation design](../../docs/core/CONVERSATION.md).
+
+CORE-006 adds separate native Windows RAM and NVIDIA VRAM adapters to the
+existing read-only capability. See [system memory design and validation](../../docs/core/SYSTEM_MEMORY.md).

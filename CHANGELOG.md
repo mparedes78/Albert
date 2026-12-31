@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — CORE-006 (native system memory capability)
+
+- Added independent native Windows RAM and exact-UUID NVIDIA VRAM providers, reusing the established metrics and deterministic authorization.
+- Added automatic target validation with local response/observation evidence and elapsed times.
+- Added 15 offline tests; 82/82 passing including regression. Native Windows target acceptance passed 5/5 scripted-intent checks; live model acceptance remains pending.
+
 ## Unreleased — CORE-005 (conversational reference)
 
 - Added typed memory intent, session-local refinement, and deterministic rendering of authorized actor results.

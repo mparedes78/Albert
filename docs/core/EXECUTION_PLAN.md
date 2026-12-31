@@ -14,16 +14,14 @@ Integrate → Extend → Build.
 ## Work packages
 
 Current checkpoint: CORE-003 published on main (owner-reported e8f5dbc).
-CORE-004 proceeds on `feature/CORE-004-actor-runtime` under
-[GitFlow](../BRANCHING_STRATEGY.md). The offline runtime reference and
-46 synthetic tests (19 new, 27 regression) passed in the development
-copy. See [runtime design and evidence](ACTOR_RUNTIME.md).
-CORE-005 is prepared as a dependent feature branch patch; its
-[conversational reference](CONVERSATION.md) passed 21 new tests (67
-including regression), using scripted intent and mocked transport.
-CORE-004 must be merged into develop before applying CORE-005.
-Both feature integrations, live model interpretation and actual
-platform capability validation remain pending.
+CORE-004 and CORE-005 feature integration was reported complete by
+the owner; remote commit identities have not been independently verified.
+CORE-006 is prepared on the CORE-005 content baseline under
+[GitFlow](../BRANCHING_STRATEGY.md). The native memory adapters and
+[target validation runner](SYSTEM_MEMORY.md) passed 15 new offline tests
+(82 including regression). MAXIOMEN native Windows acceptance passed 5/5 checks with scripted
+intent; the local evidence was reviewed. Live model interpretation
+remains pending.
 
 | ID | Work package | Exit outcome |
 |---|---|---|
