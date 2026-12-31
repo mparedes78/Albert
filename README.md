@@ -33,7 +33,7 @@ The project has two related workstreams in one repository:
 - [Research charter](RESEARCH_CHARTER.md) and [research roadmap](docs/RESEARCH_ROADMAP.md)
 - [Core baseline](docs/core/BASELINE.md), [execution plan](docs/core/EXECUTION_PLAN.md)
   and [architecture proposal](docs/core/ARCHITECTURE_PROPOSAL.md)
-- [Actor runtime](docs/core/ACTOR_RUNTIME.md), [conversational integration](docs/core/CONVERSATION.md) and [GitFlow](docs/BRANCHING_STRATEGY.md)
+- [Actor runtime](docs/core/ACTOR_RUNTIME.md), [conversational integration](docs/core/CONVERSATION.md), [native memory capability](docs/core/SYSTEM_MEMORY.md) and [GitFlow](docs/BRANCHING_STRATEGY.md)
 - [INTENT-E2E-007-J candidate](experiments/EXP-001/intent-execution/README.md)
 - [POC-001 closure](experiments/POC-001/POC-001_CLOSURE.md)
 

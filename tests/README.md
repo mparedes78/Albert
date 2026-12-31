@@ -1,6 +1,6 @@
 # Albert Core tests
 
-Run the synthetic CORE-003 through CORE-005 suites from the repository root:
+Run the synthetic CORE-003 through CORE-006 suites from the repository root:
 
 ```text
 python -B -m unittest discover -s tests -p "test_*.py" -v
@@ -18,3 +18,7 @@ The offline conversation demonstration is `python -B scripts/demo_conversation.p
 It logs exact responses in `evidence/CORE-005/` and requires no live inference.
 The optional `--live-model` flag requires an already running loopback service;
 observations remain synthetic.
+
+For the native Windows target validation, run `python -B scripts/run_real_memory.py`.
+This distinct gate reads actual RAM/VRAM and stores a ZIP in `evidence/CORE-006/`;
+unit tests remain offline. Optional live model mode requires an existing local server.
