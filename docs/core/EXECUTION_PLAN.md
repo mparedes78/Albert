@@ -13,11 +13,13 @@ Integrate → Extend → Build.
 
 ## Work packages
 
-Current checkpoint: CORE-000/001 completed; owner reported main at 8a5c7b1.
-Actor-first direction and provisional Python reference agreed. CORE-003
-reference and 27 synthetic tests verified in a development copy, pending
-repository integration. See [contract design and evidence](CONTRACTS_DESIGN.md).
-Real target capability validation remains pending.
+Current checkpoint: CORE-003 published on main (owner-reported e8f5dbc).
+CORE-004 proceeds on `feature/CORE-004-actor-runtime` under
+[GitFlow](../BRANCHING_STRATEGY.md). The offline runtime reference and
+46 synthetic tests (19 new, 27 regression) passed in the development
+copy. See [runtime design and evidence](ACTOR_RUNTIME.md).
+Feature branch integration and actual platform capability validation
+remain pending.
 
 | ID | Work package | Exit outcome |
 |---|---|---|
@@ -28,7 +30,7 @@ Real target capability validation remains pending.
 | CORE-004 | Initial runtime | Single-host goal/task execution, capability selection, deterministic policy and observable results |
 | CORE-005 | Conversational integration | Contextual refinement, typed intent and independent authorization through replaceable provider boundary |
 | CORE-006 | First functional capability | Bounded, read-only system monitoring with fresh, attributable observations and honest failure responses |
-| CORE-007 | Cooperative actors | Expand the initial logical interaction to cooperative delegation, actor selection and traceable task responsibility |
+| CORE-007 | Cooperative actors | Extend initial reassignment to richer cooperative delegation, dynamic responsibilities and multi-actor objectives |
 | CORE-008 | Persistence and recovery | Durable objectives, interruption, reassignment and reconciliation evaluated against defined failure cases |
 | CORE-009 | Voice integration | Replaceable STT/TTS and independently evaluated recognition, responsiveness, resource consumption and authorization |
 | CORE-010 | First integrated version | Release candidate only after its declared acceptance criteria and dependency constraints are satisfied |

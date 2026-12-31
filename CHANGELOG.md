@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — CORE-004 (initial actor runtime)
+
+- Added capability discovery, deterministic candidate selection and bounded reassignment after an explicit executor decline. Reused CORE-003 authorization and result validation.
+- Added an in-memory interaction journal and automatic local JSON evidence export in the synthetic demonstration.
+- Added 19 runtime tests; 46/46 passing including CORE-003 regressions. No physical-node or live-provider acceptance is claimed.
+- Documented GitFlow and preserved the research history.
+
 ## Unreleased — CORE-003 (actor interaction reference)
 
 - Added a bounded Python standard-library implementation of the first cooperative actor interaction, including independent acceptance, clarification, decline and deterministic authorization.

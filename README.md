@@ -23,8 +23,8 @@ The project has two related workstreams in one repository:
 | [benchmarks/](benchmarks/) | Reproducible benchmark material |
 | [docs/](docs/) | Shared vision, architecture, decisions and research records |
 | [docs/core/](docs/core/) | Core baseline, execution plan and architecture proposal |
-| [src/albert/](src/albert/) | Reserved for approved Core implementation |
-| [tests/](tests/) | Reserved for Core tests |
+| [src/albert/](src/albert/) | Functional Core reference implementation |
+| [tests/](tests/) | Core contract and runtime tests |
 | [scripts/](scripts/) | Project utilities and scoped verification |
 
 ## Start here
@@ -33,6 +33,7 @@ The project has two related workstreams in one repository:
 - [Research charter](RESEARCH_CHARTER.md) and [research roadmap](docs/RESEARCH_ROADMAP.md)
 - [Core baseline](docs/core/BASELINE.md), [execution plan](docs/core/EXECUTION_PLAN.md)
   and [architecture proposal](docs/core/ARCHITECTURE_PROPOSAL.md)
+- [Actor runtime](docs/core/ACTOR_RUNTIME.md) and [GitFlow](docs/BRANCHING_STRATEGY.md)
 - [INTENT-E2E-007-J candidate](experiments/EXP-001/intent-execution/README.md)
 - [POC-001 closure](experiments/POC-001/POC-001_CLOSURE.md)
 
