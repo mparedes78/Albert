@@ -18,8 +18,12 @@ CORE-004 proceeds on `feature/CORE-004-actor-runtime` under
 [GitFlow](../BRANCHING_STRATEGY.md). The offline runtime reference and
 46 synthetic tests (19 new, 27 regression) passed in the development
 copy. See [runtime design and evidence](ACTOR_RUNTIME.md).
-Feature branch integration and actual platform capability validation
-remain pending.
+CORE-005 is prepared as a dependent feature branch patch; its
+[conversational reference](CONVERSATION.md) passed 21 new tests (67
+including regression), using scripted intent and mocked transport.
+CORE-004 must be merged into develop before applying CORE-005.
+Both feature integrations, live model interpretation and actual
+platform capability validation remain pending.
 
 | ID | Work package | Exit outcome |
 |---|---|---|

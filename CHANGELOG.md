@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — CORE-005 (conversational reference)
+
+- Added typed memory intent, session-local refinement, and deterministic rendering of authorized actor results.
+- Added a provisional llama.cpp loopback interpreter and a fully offline scripted demonstration with exact response journals.
+- Added 21 conversation and adapter tests; 67/67 passing including prior Core tests. Live interpretation and physical observations are not yet validated.
+
 ## Unreleased — CORE-004 (initial actor runtime)
 
 - Added capability discovery, deterministic candidate selection and bounded reassignment after an explicit executor decline. Reused CORE-003 authorization and result validation.

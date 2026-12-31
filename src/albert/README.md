@@ -10,3 +10,7 @@ and the [execution plan](../../docs/core/EXECUTION_PLAN.md).
 
 CORE-004 adds a local ActorRuntime for discovery, bounded cooperative
 dispatch and diagnostic journals. See [runtime design](../../docs/core/ACTOR_RUNTIME.md).
+
+CORE-005 adds a bounded conversation bridge and a replaceable local
+intent interpreter. The model proposes slots; the runtime and policy
+execute only a configured read capability. See [conversation design](../../docs/core/CONVERSATION.md).
