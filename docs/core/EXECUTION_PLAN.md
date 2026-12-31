@@ -13,18 +13,22 @@ Integrate → Extend → Build.
 
 ## Work packages
 
-Current checkpoint: CORE-000 evidence review complete; CORE-001 repository changes prepared and verified in a development copy, pending application to MAXIOMEN; CORE-002 review draft prepared. Later packages remain pending.
+Current checkpoint: CORE-000/001 completed; owner reported main at 8a5c7b1.
+Actor-first direction and provisional Python reference agreed. CORE-003
+reference and 27 synthetic tests verified in a development copy, pending
+repository integration. See [contract design and evidence](CONTRACTS_DESIGN.md).
+Real target capability validation remains pending.
 
 | ID | Work package | Exit outcome |
 |---|---|---|
 | CORE-000 | Consolidate baseline | Evidence and known limitations indexed; no historical rewrites |
 | CORE-001 | Organize repository | Experimental runners relocated; shared documentation paths retained; scoped verification available |
 | CORE-002 | Minimal functional architecture | Owner-reviewed responsibility boundaries, first vertical slice, trust model and explicit non-goals |
-| CORE-003 | Fundamental contracts | Approved versioned interfaces and lifecycle rules; reusable elements selected and tests designed |
+| CORE-003 | Fundamental contracts | Versioned logical interfaces and first two-actor interaction; offline contract verification |
 | CORE-004 | Initial runtime | Single-host goal/task execution, capability selection, deterministic policy and observable results |
 | CORE-005 | Conversational integration | Contextual refinement, typed intent and independent authorization through replaceable provider boundary |
 | CORE-006 | First functional capability | Bounded, read-only system monitoring with fresh, attributable observations and honest failure responses |
-| CORE-007 | Cooperative actors | Delegation and typed result exchange, with at least two independently addressable logical actors and traceable task ownership |
+| CORE-007 | Cooperative actors | Expand the initial logical interaction to cooperative delegation, actor selection and traceable task responsibility |
 | CORE-008 | Persistence and recovery | Durable objectives, interruption, reassignment and reconciliation evaluated against defined failure cases |
 | CORE-009 | Voice integration | Replaceable STT/TTS and independently evaluated recognition, responsiveness, resource consumption and authorization |
 | CORE-010 | First integrated version | Release candidate only after its declared acceptance criteria and dependency constraints are satisfied |

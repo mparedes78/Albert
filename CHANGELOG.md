@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — CORE-003 (actor interaction reference)
+
+- Added a bounded Python standard-library implementation of the first cooperative actor interaction, including independent acceptance, clarification, decline and deterministic authorization.
+- Added 27 passing synthetic contract tests and documented limitations; no physical-node or live-provider validation is claimed.
+- Kept the research history and provisional technology selection unchanged.
+
 ## Unreleased — 2026-12-30 (Core foundation)
 
 - Consolidated the three 007-J keyboard-mode deviations and qualified integration candidate evidence without reopening the experiment or changing historical outcomes.

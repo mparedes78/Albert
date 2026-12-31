@@ -1,8 +1,9 @@
 # Albert Core source
 
-Reserved for reviewed implementation work. Experimental source remains under
-`experiments/` until a specific reuse decision and acceptance criteria are
-defined. There is no production runtime here yet.
+CORE-003 is a Python standard-library reference for an initial cooperative
+actor interaction. The logical contracts are independent of any permanent
+runtime, model provider or transport. The read-only memory capability uses
+an injected provider; it does not access hardware by itself.
 
-See [CORE-002](../../docs/core/ARCHITECTURE_PROPOSAL.md) and the
-[execution plan](../../docs/core/EXECUTION_PLAN.md).
+See [contract design and evidence](../../docs/core/CONTRACTS_DESIGN.md)
+and the [execution plan](../../docs/core/EXECUTION_PLAN.md).
