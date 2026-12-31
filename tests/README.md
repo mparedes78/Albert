@@ -22,3 +22,6 @@ observations remain synthetic.
 For the native Windows target validation, run `python -B scripts/run_real_memory.py`.
 This distinct gate reads actual RAM/VRAM and stores a ZIP in `evidence/CORE-006/`;
 unit tests remain offline. Optional live model mode requires an existing local server.
+
+CORE-006-R1 targeted harness regression: `python -B -m unittest discover -s tests -p test_refinement_validation.py -v`.
+Live clarification recovery uses `python -B scripts/run_refinement_validation.py` on native Windows with the established local model running.
