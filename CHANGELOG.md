@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — CORE-006-R1 (clarification validation)
+
+- Recorded the live-model deviation without changing the accepted native read-only capability or model prompt.
+- Added three controlled wrong-intent recovery cases with bounded clarification, outcome correlation and automatic evidence. Five new harness tests passed offline; live recovery passed 3/3 on the first clarification.
+
 ## Unreleased — CORE-006 (native system memory capability)
 
 - Added independent native Windows RAM and exact-UUID NVIDIA VRAM providers, reusing the established metrics and deterministic authorization.

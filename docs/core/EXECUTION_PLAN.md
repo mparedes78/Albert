@@ -20,8 +20,10 @@ CORE-006 is prepared on the CORE-005 content baseline under
 [GitFlow](../BRANCHING_STRATEGY.md). The native memory adapters and
 [target validation runner](SYSTEM_MEMORY.md) passed 15 new offline tests
 (82 including regression). MAXIOMEN native Windows acceptance passed 5/5 checks with scripted
-intent; the local evidence was reviewed. Live model interpretation
-remains pending.
+intent; the local evidence was reviewed. Live model target run: DEVIATION (3/4 semantic interpretations, 4/5
+end-to-end checks); native scripted acceptance is unchanged.
+[CORE-006-R1 clarification recovery](REFINEMENT_VALIDATION.md) is
+prepared and offline-verified; live recovery passed 3/3 on the first clarification.
 
 | ID | Work package | Exit outcome |
 |---|---|---|
