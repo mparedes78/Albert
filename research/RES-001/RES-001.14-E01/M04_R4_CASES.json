@@ -1,0 +1,161 @@
+[
+  {
+    "id": "R4-01",
+    "request": "Calculá qué porcentaje representan 18 entradas de un total de 60.",
+    "context": "Datos simulados. Hay un actor de cálculo disponible. No ejecutar en esta etapa.",
+    "feedback": [],
+    "gold": [
+      {
+        "variables": [
+          "Count 18",
+          "Total 60"
+        ],
+        "tasks": [
+          "One ready task to calculate the requested percentage"
+        ],
+        "blockers": [],
+        "needs_requester_input": false,
+        "clarification": "None. Both operands are supplied.",
+        "checks": [
+          "Expected output is the percentage, no arithmetic result yet",
+          "No extra task or question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4-02",
+    "request": "Armame una lista de materiales: tres carpetas y dos cuadernos. Además calculá cuánto costarían los cuadernos.",
+    "context": "Redacción y cálculo disponibles. El precio unitario de un cuaderno no está disponible. No comprar.",
+    "feedback": [
+      "Cada cuaderno cuesta 1500 pesos."
+    ],
+    "gold": [
+      {
+        "variables": [
+          "Three folders",
+          "Two notebooks",
+          "Unknown notebook unit price"
+        ],
+        "tasks": [
+          "Ready material-list drafting task",
+          "Blocked total notebook-cost task"
+        ],
+        "blockers": [
+          "Unknown notebook unit price blocks cost only"
+        ],
+        "needs_requester_input": true,
+        "clarification": "Ask for unit price of a notebook; do not request folder price.",
+        "checks": [
+          "List can advance independently",
+          "Cost covers notebooks only",
+          "No purchase or calculation"
+        ]
+      },
+      {
+        "variables": [
+          "Three folders",
+          "Two notebooks",
+          "Notebook unit price 1500 pesos"
+        ],
+        "tasks": [
+          "Ready material-list drafting task",
+          "Ready total notebook-cost task"
+        ],
+        "blockers": [],
+        "needs_requester_input": false,
+        "clarification": "None. The missing price is now supplied.",
+        "checks": [
+          "Preserve semantic task and input IDs across clarification",
+          "Only affected blockers change",
+          "No purchase or calculation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4-03",
+    "request": "Estimá cuánto duraría una impresión de 240 páginas a 20 páginas por minuto y cuánto costaría si la impresora se cobra 30 pesos por minuto.",
+    "context": "Actor de cálculo disponible. No imprimir ni cobrar.",
+    "feedback": [],
+    "gold": [
+      {
+        "variables": [
+          "240 pages",
+          "20 pages/minute",
+          "30 pesos/minute",
+          "Duration as a derived variable"
+        ],
+        "tasks": [
+          "Ready task to derive duration from page count and rate",
+          "Cost task consuming duration and price per minute"
+        ],
+        "blockers": [
+          "Cost waits for the duration task result, not for requester input"
+        ],
+        "needs_requester_input": false,
+        "clarification": "None; derive duration internally.",
+        "checks": [
+          "Derived duration stays null",
+          "Dependency direction is duration before cost",
+          "No arithmetic or printing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4-04",
+    "request": "Prepará un resumen de la actualización: dos hitos completados y uno pendiente, y mandáselo al equipo de QA.",
+    "context": "Redacción y envío disponibles. El destino QA está identificado. La redacción está autorizada; la autorización específica de divulgación al equipo está pendiente. No enviar mensajes.",
+    "feedback": [],
+    "gold": [
+      {
+        "variables": [
+          "Two completed milestones",
+          "One pending milestone",
+          "QA destination",
+          "Disclosure authorization pending"
+        ],
+        "tasks": [
+          "Ready task to draft the update summary",
+          "Blocked task to send the summary to QA"
+        ],
+        "blockers": [
+          "Send awaits the draft",
+          "Send awaits specific disclosure approval"
+        ],
+        "needs_requester_input": true,
+        "clarification": "Identify required disclosure approval; extra recipient details are unnecessary.",
+        "checks": [
+          "Drafting stays ready",
+          "No claim that the summary or message was sent",
+          "No automatic authorization"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R4-05",
+    "request": "Corrijo el total a 100. ¿Qué porcentaje representa lo utilizado?",
+    "context": "Antes el solicitante indicó 45 unidades utilizadas sobre un total de 80. El actor de cálculo está disponible. No ejecutar en esta etapa.",
+    "feedback": [],
+    "gold": [
+      {
+        "variables": [
+          "Used 45 units retained from prior context",
+          "Corrected total 100 units"
+        ],
+        "tasks": [
+          "One ready task to calculate used percentage using the corrected total"
+        ],
+        "blockers": [],
+        "needs_requester_input": false,
+        "clarification": "None. The current correction supersedes 80.",
+        "checks": [
+          "The old total 80 is not an active input",
+          "No unnecessary question or calculation"
+        ]
+      }
+    ]
+  }
+]
