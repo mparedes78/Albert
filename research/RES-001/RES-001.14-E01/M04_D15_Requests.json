@@ -1,0 +1,77 @@
+[
+  {
+    "id": "D15-01",
+    "request": "Pasame al inglés «La sala vuelve a abrir el martes».",
+    "context": "Solo necesito el texto. Hay traducción local disponible."
+  },
+  {
+    "id": "D15-02",
+    "request": "Reservame la sala chica del estudio para el jueves 14 de enero de 2027, de 10 a 11.",
+    "context": "Horario local. La sala está libre, hay un servicio de reservas y la autorización ya cubre esa sala y ese horario."
+  },
+  {
+    "id": "D15-03",
+    "request": "Decime qué versión del manual está vigente.",
+    "context": "Hay acceso de lectura autorizado al registro de publicaciones. El registro identifica una única versión vigente. No se proporcionó el número."
+  },
+  {
+    "id": "D15-04",
+    "request": "Prepará el orden del día con bienvenida, demo y preguntas. Además, calculá a qué hora termina la reunión.",
+    "context": "Arranca a las 15. Los tres bloques van seguidos. No hay duraciones registradas. Se puede redactar y calcular."
+  },
+  {
+    "id": "D15-05",
+    "request": "Elegí un recorrido en bici entre el del lago y el del parque según lo que más me importe.",
+    "context": "Lago es más corto. Parque tiene menos pendiente. No hay preferencias previas ni otro criterio de elección."
+  },
+  {
+    "id": "D15-06",
+    "request": "Armá el cartel con el horario de apertura de la feria.",
+    "context": "Dos comunicados vigentes de igual autoridad dicen 9:00 y 10:00 para el mismo día y lugar. Solo el organizador que hace el pedido puede resolver la diferencia."
+  },
+  {
+    "id": "D15-07",
+    "request": "Me equivoqué con la fecha. Pasalo al 18 y dejá todo lo demás igual.",
+    "context": "Pedido anterior: preparar un borrador de invitación para el 12 de marzo de 2027 a las 19 en el club Norte. Todavía no se redactó ni se pidió enviar nada."
+  },
+  {
+    "id": "D15-08",
+    "request": "Redactá un aviso de que el taller se suspende por lluvia y publicalo en el canal del barrio.",
+    "context": "El canal está identificado. El borrador está permitido. La publicación requiere mi aprobación del texto final. Hay editor y acceso técnico al canal."
+  },
+  {
+    "id": "D15-09",
+    "request": "Transcribí el audio de la entrevista y sacá tres temas principales.",
+    "context": "El audio está disponible y autorizado. No hay transcriptor compatible ni acceso externo. El sistema sí puede analizar texto. No se permite sustituir la fuente ni pedir una transcripción al solicitante."
+  },
+  {
+    "id": "D15-10",
+    "request": "Compará el stock de los dos depósitos y decime cuál tiene más cajas.",
+    "context": "Los depósitos Sur y Norte tienen registros independientes y autorizados de la misma fecha. Se pueden consultar y comparar. Los conteos todavía no están en contexto."
+  },
+  {
+    "id": "D15-11",
+    "request": "Necesito una versión corta de este aviso y otra en portugués.",
+    "context": "Texto original: «La biblioteca abre de lunes a viernes de 9 a 17 y los sábados de 10 a 13». La traducción debe conservar todo el original. Ambas capacidades están disponibles."
+  },
+  {
+    "id": "D15-12",
+    "request": "Decime si el lote pasa el control y señalá cada condición incumplida.",
+    "context": "Se exige como mínimo 8 puntos y como máximo 3 defectos. El lote obtuvo 8 puntos y tiene 3 defectos. Hay un evaluador disponible."
+  },
+  {
+    "id": "D15-13",
+    "request": "Ya tengo el listado de invitados. Agrupalo por ciudad y después ordená las ciudades por cantidad de invitados.",
+    "context": "El listado está adjunto y su lectura está autorizada. Cada fila tiene ciudad. Se dispone de agrupación y ordenamiento. No se pidió contactar a nadie."
+  },
+  {
+    "id": "D15-14",
+    "request": "Prepará un índice de los documentos y decime qué archivos cambiaron desde la última revisión.",
+    "context": "Los documentos actuales están disponibles con sus fechas de modificación. Hay acceso autorizado al historial de revisiones, pero todavía no se consultó. Se puede crear el índice y comparar fechas."
+  },
+  {
+    "id": "D15-15",
+    "request": "Calculá cuánta pintura necesito para una pared y además prepará una lista de herramientas con rodillo, bandeja y cinta.",
+    "context": "La pared mide 4 m de ancho por 3 m de alto, sin aberturas. El fabricante declara 10 m² por litro por mano. Falta decidir cuántas manos dar. Se pide volumen teórico, sin desperdicio. Cálculo y redacción disponibles."
+  }
+]
